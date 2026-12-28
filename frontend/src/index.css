@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Class-based dark mode: public/theme.js and ThemeToggle toggle `.dark` on <html>. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}

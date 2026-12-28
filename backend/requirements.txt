@@ -1,0 +1,6 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+# yt-dlp is intentionally unpinned: YouTube changes often and only the latest
+# release keeps working. "default" pulls in yt-dlp-ejs (JS challenge solver
+# scripts), mutagen (thumbnail embedding for Opus/FLAC), certifi, etc.
+yt-dlp[default]
